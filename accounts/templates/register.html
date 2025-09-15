@@ -13,7 +13,6 @@
             <i class="fas fa-user-plus fa-3x text-primary"></i>
           </div>
           <h2 class="auth-title">Crear Cuenta Nueva</h2>
-          <p class="auth-subtitle">Únete a nuestra comunidad</p>
         </div>
         
         <!-- Mostrar mensajes de error o éxito -->
@@ -186,7 +185,7 @@
           <div class="d-grid gap-2 mb-3">
             <button type="submit" class="btn btn-primary btn-lg auth-submit-btn" id="submitBtn">
               <span class="spinner-border spinner-border-sm d-none" id="submitSpinner"></span>
-              <i class="fas fa-user-plus" id="submitIcon"></i> Crear Mi Cuenta
+              <i class="fas fa-user-plus" id="submitIcon"></i> Crear Cuenta
             </button>
           </div>
 
@@ -194,7 +193,6 @@
           <div class="text-center">
             <hr class="my-3">
             <div class="auth-switch">
-              <p class="mb-2 text-muted">¿Ya tienes una cuenta?</p>
               <a href="{% url 'accounts:login' %}" class="btn btn-outline-primary">
                 <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
               </a>
@@ -208,7 +206,7 @@
 
 <style>
 .auth-card {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #cdced3ff 0%, #6d76a7ff 100%);
   border: none;
   border-radius: 20px;
   box-shadow: 0 15px 35px rgba(0,0,0,0.2);
@@ -225,7 +223,7 @@
 }
 
 .auth-icon {
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #e3e4e9ff, #3a3753ff);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -264,7 +262,7 @@
 }
 
 .auth-submit-btn {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #e3e4ebff 0%, #4e4f70ff 100%);
   border: none;
   border-radius: 12px;
   padding: 15px;
@@ -292,7 +290,7 @@
 }
 
 .btn-outline-primary:hover {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #f5f5f8ff 0%, #46465eff 100%);
   border-color: transparent;
   transform: translateY(-1px);
 }
